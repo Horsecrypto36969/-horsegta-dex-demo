@@ -1,2 +1,0 @@
-# -horsegta-dex-demo
-HorseGTA
